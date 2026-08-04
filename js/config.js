@@ -1,8 +1,9 @@
 /* CONTENIDO DE LA DEMO — edita solo este archivo. */
 window.DEMO = {
   marca: {
-    nombre: "NEXUS", eslogan: "Agencia creativa premium", whatsapp: "51999000111",
+    nombre: "NEXUS", eslogan: "Agencia creativa premium", whatsapp: "51999000111", email: "hola@nexus.studio",
     ctaNav: { texto: "Empezar proyecto", destino: "contacto" },
+    redes: { instagram: "https://instagram.com/", facebook: "https://facebook.com/", tiktok: "https://tiktok.com/", x: "https://x.com/" },
     colores: { primario: "#a855f7", secundario: "#ec4899", acento: "#f5c451", fondo: "#0b0714", superficie: "#160f26", texto: "#f6f1ff", textoSuave: "#bcb0d8" }
   },
   secciones: [
@@ -59,6 +60,9 @@ window.DEMO = {
         { q: "¿Cuánto dura un proyecto?", a: "Depende del alcance, pero un sitio premium suele tomar de 3 a 6 semanas." },
         { q: "¿Ofrecen soporte después del lanzamiento?", a: "Sí, todos los paquetes incluyen soporte y podemos gestionar tu web a largo plazo." }
       ] },
+    { tipo: "form", id: "contacto", menu: "Contacto", etiqueta: "Contacto", titulo: "Empecemos tu proyecto", alt: true,
+      infoTitulo: "Hablemos de tu marca", infoTexto: "Cuéntanos qué necesitas y te enviamos una propuesta a la medida.",
+      direccion: "Av. Creativa 100, Barranco, Lima", boton: "Enviar propuesta" },
     { tipo: "cta", titulo: "Creemos algo extraordinario", texto: "Cuéntanos tu proyecto y diseñemos juntos una marca que deje huella.", boton: "Empezar mi proyecto", wa: "Hola NEXUS! Quiero empezar un proyecto premium ★" }
   ]
 };
